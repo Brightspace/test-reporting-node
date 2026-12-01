@@ -58,6 +58,11 @@ If your test framework isn't supported by the built-in reporters, you can build
 your own using the `ReportBuilder` class. See [Report Builder] for a complete
 walkthrough of creating a custom reporter for any test framework.
 
+#### Merging Reports
+
+Test frameworks that run in parallel may produce one report file per worker.
+Use [Merge Reports] to combine those worker reports into a single output file.
+
 ### Output
 
 Reporters in this package output the D2L test report JSON format, which is
@@ -139,6 +144,7 @@ refer to the [semantic-release GitHub Action] documentation.
 [Web Test Runner]: ./docs/reporters/web-test-runner.md
 [WebdriverIO]: ./docs/reporters/webdriverio.md
 [Report Builder]: ./docs/report-builder.md
+[Merge Reports]: ./docs/merge-reports.md
 [Report Configuration]: ./docs/report-configuration.md
 [Report Configuration Format]: ./docs/format/report-configuration.md
 [Report Format]: ./docs/format/report.md

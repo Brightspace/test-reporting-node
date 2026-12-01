@@ -70,6 +70,8 @@ export const config = {
 };
 ```
 
+For merging the worker reports produced by parallel runs, see [Merge Reports].
+
 > [!NOTE]
 > WebdriverIO does not expose source line and column information, so each test
 > detail records only the file path under `location`. Browsers not supported by
@@ -80,3 +82,4 @@ export const config = {
 
 <!-- links -->
 [official documentation for WebdriverIO]: https://webdriver.io/docs/customreporter
+[Merge Reports]: ../merge-reports.md
