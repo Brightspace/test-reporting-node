@@ -86,7 +86,7 @@
     "eslint-plugin-playwright": "^2",
     "eslint-plugin-promise": "^7",
     "jest": "^30",
-    "npm-run-all": "^4",
+    "npm-run-all2": "^8",
     "playwright": "^1",
     "proxy-agent": "^8.0.1",
     "sinon": "^22",
