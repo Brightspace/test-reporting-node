@@ -14,6 +14,7 @@ jobs:
     timeout-minutes: 15
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       id-token: write
     steps:
       - name: Checkout
@@ -32,7 +33,6 @@ jobs:
         uses: BrightspaceUI/actions/semantic-release@main
         with:
           GITHUB_TOKEN: ${{secrets.D2L_RELEASE_TOKEN}}
-          NPM_TOKEN: ${{secrets.NPM_TOKEN}}
           NPM: true
       - name: Trigger downstream updates
         uses: Brightspace/third-party-actions@actions/github-script
