@@ -66,12 +66,12 @@ describe('report builder', () => {
 	beforeEach(() => {
 		const originalReadFileSync = fs.readFileSync;
 
-		mock.method(fs, 'readFileSync', (filePath) => {
+		mock.method(fs, 'readFileSync', (filePath, ...args) => {
 			if (configPathPredicate(filePath)) {
 				return testConfig;
 			}
 
-			return originalReadFileSync(filePath);
+			return originalReadFileSync(filePath, ...args);
 		});
 	});
 
